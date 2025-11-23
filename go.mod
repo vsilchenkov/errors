@@ -1,9 +1,10 @@
-module erroring
+module github.com/vsilchenkov/errors
 
 go 1.25.1
 
+require github.com/cockroachdb/errors v1.12.0
+
 require (
-	github.com/cockroachdb/errors v1.12.0 // indirect
 	github.com/cockroachdb/logtags v0.0.0-20230118201751-21c54148d20b // indirect
 	github.com/cockroachdb/redact v1.1.5 // indirect
 	github.com/getsentry/sentry-go v0.27.0 // indirect
